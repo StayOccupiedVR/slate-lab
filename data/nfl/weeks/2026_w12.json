@@ -274,7 +274,15 @@
     "ml_home": -113,
     "captured": "20261125T035020Z"
    },
-   "revised": null,
+   "revised": {
+    "filed": "2026-11-29T21:12:57Z",
+    "reason": "qb_change",
+    "p_away": 0.8534,
+    "qb": {
+     "away": "Drake Maye",
+     "home": "DJ Uiagalelei"
+    }
+   },
    "close": null,
    "result": null
   },
@@ -297,7 +305,15 @@
     "ml_home": 279,
     "captured": "20261125T035020Z"
    },
-   "revised": null,
+   "revised": {
+    "filed": "2026-11-29T21:12:57Z",
+    "reason": "qb_change",
+    "p_away": 0.4899,
+    "qb": {
+     "away": "Jayden Daniels",
+     "home": "Josh Johnson"
+    }
+   },
    "close": null,
    "result": null
   },
@@ -320,7 +336,15 @@
     "ml_home": -179,
     "captured": "20261125T035020Z"
    },
-   "revised": null,
+   "revised": {
+    "filed": "2026-11-29T21:12:57Z",
+    "reason": "qb_change",
+    "p_away": 0.8537,
+    "qb": {
+     "away": "Sam Darnold",
+     "home": "Mac Jones"
+    }
+   },
    "close": null,
    "result": null
   },
