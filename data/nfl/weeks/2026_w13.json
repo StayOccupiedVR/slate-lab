@@ -205,7 +205,15 @@
     "ml_home": 171,
     "captured": "20261202T162832Z"
    },
-   "revised": null,
+   "revised": {
+    "filed": "2026-12-06T21:09:20Z",
+    "reason": "qb_change",
+    "p_away": 0.6939,
+    "qb": {
+     "away": "Joe Milton III",
+     "home": "Kedon Slovis"
+    }
+   },
    "close": null,
    "result": null
   },
