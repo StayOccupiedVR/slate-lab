@@ -1,0 +1,693 @@
+{
+ "captured": "20261216T092210Z",
+ "events": [
+  {
+   "commence": "2026-12-18T01:15:00Z",
+   "away_id": "SF",
+   "home_id": "LAC",
+   "away": "San Francisco 49ers",
+   "home": "Los Angeles Chargers",
+   "books": {
+    "draftkings": {
+     "ml_away": -640,
+     "ml_home": 470,
+     "spread_home": 10.5
+    },
+    "fanduel": {
+     "ml_away": -770,
+     "ml_home": 540,
+     "spread_home": 10.5
+    },
+    "hardrockbet": {
+     "ml_away": -800,
+     "ml_home": 525,
+     "spread_home": 10.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-19T22:00:00Z",
+   "away_id": "SEA",
+   "home_id": "PHI",
+   "away": "Seattle Seahawks",
+   "home": "Philadelphia Eagles",
+   "books": {
+    "draftkings": {
+     "ml_away": -660,
+     "ml_home": 479,
+     "spread_home": 11.5
+    },
+    "fanduel": {
+     "ml_away": -820,
+     "ml_home": 570,
+     "spread_home": 11.5
+    },
+    "hardrockbet": {
+     "ml_away": -750,
+     "ml_home": 500,
+     "spread_home": 12.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T01:20:00Z",
+   "away_id": "CHI",
+   "home_id": "BUF",
+   "away": "Chicago Bears",
+   "home": "Buffalo Bills",
+   "books": {
+    "draftkings": {
+     "ml_away": 134,
+     "ml_home": -158,
+     "spread_home": -3.0
+    },
+    "fanduel": {
+     "ml_away": 126,
+     "ml_home": -148,
+     "spread_home": -2.5
+    },
+    "hardrockbet": {
+     "ml_away": 130,
+     "ml_home": -150,
+     "spread_home": -3.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "ATL",
+   "home_id": "WAS",
+   "away": "Atlanta Falcons",
+   "home": "Washington Commanders",
+   "books": {
+    "draftkings": {
+     "ml_away": 197,
+     "ml_home": -238,
+     "spread_home": -5.5
+    },
+    "fanduel": {
+     "ml_away": 198,
+     "ml_home": -240,
+     "spread_home": -5.5
+    },
+    "hardrockbet": {
+     "ml_away": 210,
+     "ml_home": -260,
+     "spread_home": -5.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "BAL",
+   "home_id": "PIT",
+   "away": "Baltimore Ravens",
+   "home": "Pittsburgh Steelers",
+   "books": {
+    "draftkings": {
+     "ml_away": 115,
+     "ml_home": -135,
+     "spread_home": -2.5
+    },
+    "fanduel": {
+     "ml_away": 128,
+     "ml_home": -152,
+     "spread_home": -2.5
+    },
+    "hardrockbet": {
+     "ml_away": 120,
+     "ml_home": -140,
+     "spread_home": -2.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "CIN",
+   "home_id": "CAR",
+   "away": "Cincinnati Bengals",
+   "home": "Carolina Panthers",
+   "books": {
+    "draftkings": {
+     "ml_away": -196,
+     "ml_home": 164,
+     "spread_home": 3.5
+    },
+    "fanduel": {
+     "ml_away": -198,
+     "ml_home": 166,
+     "spread_home": 3.5
+    },
+    "hardrockbet": {
+     "ml_away": -195,
+     "ml_home": 160,
+     "spread_home": 3.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "CLE",
+   "home_id": "NYG",
+   "away": "Cleveland Browns",
+   "home": "New York Giants",
+   "books": {
+    "draftkings": {
+     "ml_away": 127,
+     "ml_home": -151,
+     "spread_home": -3.0
+    },
+    "fanduel": {
+     "ml_away": 130,
+     "ml_home": -154,
+     "spread_home": -2.5
+    },
+    "hardrockbet": {
+     "ml_away": 130,
+     "ml_home": -155,
+     "spread_home": -3.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "MIA",
+   "home_id": "GB",
+   "away": "Miami Dolphins",
+   "home": "Green Bay Packers",
+   "books": {
+    "draftkings": {
+     "ml_away": 620,
+     "ml_home": -930,
+     "spread_home": -13.5
+    },
+    "fanduel": {
+     "ml_away": 730,
+     "ml_home": -1150,
+     "spread_home": -13.5
+    },
+    "hardrockbet": {
+     "ml_away": 575,
+     "ml_home": -900,
+     "spread_home": -14.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "JAX",
+   "home_id": "HOU",
+   "away": "Jacksonville Jaguars",
+   "home": "Houston Texans",
+   "books": {
+    "draftkings": {
+     "ml_away": 154,
+     "ml_home": -183,
+     "spread_home": -3.5
+    },
+    "fanduel": {
+     "ml_away": 156,
+     "ml_home": -186,
+     "spread_home": -3.5
+    },
+    "hardrockbet": {
+     "ml_away": 150,
+     "ml_home": -185,
+     "spread_home": -3.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "IND",
+   "home_id": "TEN",
+   "away": "Indianapolis Colts",
+   "home": "Tennessee Titans",
+   "books": {
+    "draftkings": {
+     "ml_away": -104,
+     "ml_home": -113,
+     "spread_home": -1.5
+    },
+    "fanduel": {
+     "ml_away": -104,
+     "ml_home": -112,
+     "spread_home": -1.5
+    },
+    "hardrockbet": {
+     "ml_away": -110,
+     "ml_home": -110,
+     "spread_home": 1.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T18:00:00Z",
+   "away_id": "NO",
+   "home_id": "TB",
+   "away": "New Orleans Saints",
+   "home": "Tampa Bay Buccaneers",
+   "books": {
+    "draftkings": {
+     "ml_away": 248,
+     "ml_home": -305,
+     "spread_home": -6.5
+    },
+    "fanduel": {
+     "ml_away": 245,
+     "ml_home": -300,
+     "spread_home": -6.5
+    },
+    "hardrockbet": {
+     "ml_away": 240,
+     "ml_home": -300,
+     "spread_home": -6.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T21:05:00Z",
+   "away_id": "NYJ",
+   "home_id": "ARI",
+   "away": "New York Jets",
+   "home": "Arizona Cardinals",
+   "books": {
+    "draftkings": {
+     "ml_away": -226,
+     "ml_home": 188,
+     "spread_home": 4.5
+    },
+    "fanduel": {
+     "ml_away": -205,
+     "ml_home": 172,
+     "spread_home": 4.5
+    },
+    "hardrockbet": {
+     "ml_away": -220,
+     "ml_home": 180,
+     "spread_home": 4.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T21:25:00Z",
+   "away_id": "DAL",
+   "home_id": "LA",
+   "away": "Dallas Cowboys",
+   "home": "Los Angeles Rams",
+   "books": {
+    "draftkings": {
+     "ml_away": 167,
+     "ml_home": -199,
+     "spread_home": -3.5
+    },
+    "fanduel": {
+     "ml_away": 162,
+     "ml_home": -194,
+     "spread_home": -3.5
+    },
+    "hardrockbet": {
+     "ml_away": 155,
+     "ml_home": -190,
+     "spread_home": -3.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-20T21:25:00Z",
+   "away_id": "DEN",
+   "home_id": "LV",
+   "away": "Denver Broncos",
+   "home": "Las Vegas Raiders",
+   "books": {
+    "draftkings": {
+     "ml_away": -281,
+     "ml_home": 230,
+     "spread_home": 6.5
+    },
+    "fanduel": {
+     "ml_away": -260,
+     "ml_home": 215,
+     "spread_home": 6.5
+    },
+    "hardrockbet": {
+     "ml_away": -275,
+     "ml_home": 230,
+     "spread_home": 6.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-21T01:20:00Z",
+   "away_id": "DET",
+   "home_id": "MIN",
+   "away": "Detroit Lions",
+   "home": "Minnesota Vikings",
+   "books": {
+    "draftkings": {
+     "ml_away": 179,
+     "ml_home": -215,
+     "spread_home": -4.5
+    },
+    "fanduel": {
+     "ml_away": 184,
+     "ml_home": -220,
+     "spread_home": -4.5
+    },
+    "hardrockbet": {
+     "ml_away": 180,
+     "ml_home": -220,
+     "spread_home": -4.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-22T01:15:00Z",
+   "away_id": "NE",
+   "home_id": "KC",
+   "away": "New England Patriots",
+   "home": "Kansas City Chiefs",
+   "books": {
+    "draftkings": {
+     "ml_away": 447,
+     "ml_home": -600,
+     "spread_home": -10.5
+    },
+    "fanduel": {
+     "ml_away": 460,
+     "ml_home": -620,
+     "spread_home": -10.5
+    },
+    "hardrockbet": {
+     "ml_away": 450,
+     "ml_home": -650,
+     "spread_home": -11.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-25T01:15:00Z",
+   "away_id": "HOU",
+   "home_id": "PHI",
+   "away": "Houston Texans",
+   "home": "Philadelphia Eagles",
+   "books": {
+    "draftkings": {
+     "ml_away": -310,
+     "ml_home": 251,
+     "spread_home": 6.5
+    },
+    "fanduel": {
+     "ml_away": -300,
+     "ml_home": 245,
+     "spread_home": 6.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-25T18:00:00Z",
+   "away_id": "GB",
+   "home_id": "CHI",
+   "away": "Green Bay Packers",
+   "home": "Chicago Bears",
+   "books": {
+    "draftkings": {
+     "ml_away": 199,
+     "ml_home": -241,
+     "spread_home": -4.5
+    },
+    "fanduel": {
+     "ml_away": 205,
+     "ml_home": -250,
+     "spread_home": -5.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-25T21:30:00Z",
+   "away_id": "BUF",
+   "home_id": "DEN",
+   "away": "Buffalo Bills",
+   "home": "Denver Broncos",
+   "books": {
+    "draftkings": {
+     "ml_away": -152,
+     "ml_home": 128,
+     "spread_home": 2.5
+    },
+    "fanduel": {
+     "ml_away": -152,
+     "ml_home": 128,
+     "spread_home": 2.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-26T01:15:00Z",
+   "away_id": "LA",
+   "home_id": "SEA",
+   "away": "Los Angeles Rams",
+   "home": "Seattle Seahawks",
+   "books": {
+    "draftkings": {
+     "ml_away": 192,
+     "ml_home": -231,
+     "spread_home": -4.5
+    },
+    "fanduel": {
+     "ml_away": 176,
+     "ml_home": -210,
+     "spread_home": -4.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-26T21:30:00Z",
+   "away_id": "CIN",
+   "home_id": "IND",
+   "away": "Cincinnati Bengals",
+   "home": "Indianapolis Colts",
+   "books": {
+    "draftkings": {
+     "ml_away": -476,
+     "ml_home": 368,
+     "spread_home": 7.5
+    },
+    "fanduel": {
+     "ml_away": -550,
+     "ml_home": 410,
+     "spread_home": 8.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T01:00:00Z",
+   "away_id": "WAS",
+   "home_id": "MIN",
+   "away": "Washington Commanders",
+   "home": "Minnesota Vikings",
+   "books": {
+    "draftkings": {
+     "ml_away": 239,
+     "ml_home": -292,
+     "spread_home": -6.5
+    },
+    "fanduel": {
+     "ml_away": 210,
+     "ml_home": -255,
+     "spread_home": -5.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "ARI",
+   "home_id": "NO",
+   "away": "Arizona Cardinals",
+   "home": "New Orleans Saints",
+   "books": {
+    "draftkings": {
+     "ml_away": 149,
+     "ml_home": -177,
+     "spread_home": -3.5
+    },
+    "fanduel": {
+     "ml_away": 136,
+     "ml_home": -164,
+     "spread_home": -3.0
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "TB",
+   "home_id": "ATL",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Atlanta Falcons",
+   "books": {
+    "draftkings": {
+     "ml_away": -192,
+     "ml_home": 161,
+     "spread_home": 3.5
+    },
+    "fanduel": {
+     "ml_away": -200,
+     "ml_home": 168,
+     "spread_home": 3.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "CLE",
+   "home_id": "BAL",
+   "away": "Cleveland Browns",
+   "home": "Baltimore Ravens",
+   "books": {
+    "draftkings": {
+     "ml_away": 108,
+     "ml_home": -128,
+     "spread_home": -2.5
+    },
+    "fanduel": {
+     "ml_away": 104,
+     "ml_home": -122,
+     "spread_home": -1.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "CAR",
+   "home_id": "PIT",
+   "away": "Carolina Panthers",
+   "home": "Pittsburgh Steelers",
+   "books": {
+    "draftkings": {
+     "ml_away": 110,
+     "ml_home": -130,
+     "spread_home": -1.5
+    },
+    "fanduel": {
+     "ml_away": 110,
+     "ml_home": -130,
+     "spread_home": -2.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "TEN",
+   "home_id": "LV",
+   "away": "Tennessee Titans",
+   "home": "Las Vegas Raiders",
+   "books": {
+    "draftkings": {
+     "ml_away": 124,
+     "ml_home": -147,
+     "spread_home": -2.5
+    },
+    "fanduel": {
+     "ml_away": 122,
+     "ml_home": -144,
+     "spread_home": -2.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "LAC",
+   "home_id": "MIA",
+   "away": "Los Angeles Chargers",
+   "home": "Miami Dolphins",
+   "books": {
+    "draftkings": {
+     "ml_away": -178,
+     "ml_home": 149,
+     "spread_home": 3.5
+    },
+    "fanduel": {
+     "ml_away": -180,
+     "ml_home": 152,
+     "spread_home": 3.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T18:00:00Z",
+   "away_id": "NE",
+   "home_id": "NYJ",
+   "away": "New England Patriots",
+   "home": "New York Jets",
+   "books": {
+    "draftkings": {
+     "ml_away": 117,
+     "ml_home": -138,
+     "spread_home": -2.5
+    },
+    "fanduel": {
+     "ml_away": 118,
+     "ml_home": -142,
+     "spread_home": -2.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-27T21:25:00Z",
+   "away_id": "SF",
+   "home_id": "KC",
+   "away": "San Francisco 49ers",
+   "home": "Kansas City Chiefs",
+   "books": {
+    "draftkings": {
+     "ml_away": -139,
+     "ml_home": 118,
+     "spread_home": 2.5
+    },
+    "fanduel": {
+     "ml_away": -148,
+     "ml_home": 126,
+     "spread_home": 2.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-28T01:20:00Z",
+   "away_id": "JAX",
+   "home_id": "DAL",
+   "away": "Jacksonville Jaguars",
+   "home": "Dallas Cowboys",
+   "books": {
+    "draftkings": {
+     "ml_away": -182,
+     "ml_home": 153,
+     "spread_home": 3.5
+    },
+    "fanduel": {
+     "ml_away": -184,
+     "ml_home": 154,
+     "spread_home": 3.5
+    }
+   }
+  },
+  {
+   "commence": "2026-12-29T01:15:00Z",
+   "away_id": "NYG",
+   "home_id": "DET",
+   "away": "New York Giants",
+   "home": "Detroit Lions",
+   "books": {
+    "draftkings": {
+     "ml_away": 230,
+     "ml_home": -281,
+     "spread_home": -6.5
+    },
+    "fanduel": {
+     "ml_away": 245,
+     "ml_home": -300,
+     "spread_home": -6.5
+    }
+   }
+  }
+ ]
+}
