@@ -22,8 +22,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": -218,
+    "ml_home": 182,
+    "captured": "20261209T051102Z"
+   },
+   "result": {
+    "away_score": 10.0,
+    "home_score": 9.0
+   }
   },
   {
    "game_id": "2026_14_TB_BAL",
@@ -45,8 +53,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 117,
+    "ml_home": -139,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 33.0,
+    "home_score": 32.0
+   }
   },
   {
    "game_id": "2026_14_NO_CAR",
@@ -68,8 +84,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 210,
+    "ml_home": -255,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 35.0,
+    "home_score": 52.0
+   }
   },
   {
    "game_id": "2026_14_KC_CIN",
@@ -91,8 +115,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": -147,
+    "ml_home": 124,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 20.0,
+    "home_score": 30.0
+   }
   },
   {
    "game_id": "2026_14_ATL_CLE",
@@ -114,8 +146,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 146,
+    "ml_home": -173,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 13.0,
+    "home_score": 27.0
+   }
   },
   {
    "game_id": "2026_14_TEN_DET",
@@ -137,8 +177,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 431,
+    "ml_home": -575,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 24.0,
+    "home_score": 31.0
+   }
   },
   {
    "game_id": "2026_14_CHI_MIA",
@@ -160,8 +208,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": -1260,
+    "ml_home": 780,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 29.0,
+    "home_score": 23.0
+   }
   },
   {
    "game_id": "2026_14_DEN_NYJ",
@@ -183,8 +239,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": -156,
+    "ml_home": 131,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 24.0,
+    "home_score": 22.0
+   }
   },
   {
    "game_id": "2026_14_IND_PHI",
@@ -206,8 +270,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 130,
+    "ml_home": -154,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 27.0,
+    "home_score": 0.0
+   }
   },
   {
    "game_id": "2026_14_HOU_WAS",
@@ -229,8 +301,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": -158,
+    "ml_home": 133,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 19.0,
+    "home_score": 22.0
+   }
   },
   {
    "game_id": "2026_14_LAC_LV",
@@ -252,8 +332,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 145,
+    "ml_home": -172,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 41.0,
+    "home_score": 18.0
+   }
   },
   {
    "game_id": "2026_14_NYG_SEA",
@@ -275,8 +363,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 330,
+    "ml_home": -419,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 10.0,
+    "home_score": 38.0
+   }
   },
   {
    "game_id": "2026_14_LA_SF",
@@ -298,8 +394,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 219,
+    "ml_home": -267,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 12.0,
+    "home_score": 27.0
+   }
   },
   {
    "game_id": "2026_14_BUF_GB",
@@ -321,8 +425,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": -144,
+    "ml_home": 122,
+    "captured": "20261211T104548Z"
+   },
+   "result": {
+    "away_score": 40.0,
+    "home_score": 37.0
+   }
   },
   {
    "game_id": "2026_14_PIT_JAX",
@@ -344,8 +456,16 @@
     "captured": "20261209T051102Z"
    },
    "revised": null,
-   "close": null,
-   "result": null
+   "close": {
+    "book": "draftkings",
+    "ml_away": 229,
+    "ml_home": -280,
+    "captured": "20261214T103057Z"
+   },
+   "result": {
+    "away_score": 9.0,
+    "home_score": 27.0
+   }
   }
  ]
 }
