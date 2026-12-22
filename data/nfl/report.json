@@ -1,9 +1,9 @@
 {
  "season": 2026,
- "n": 144,
- "logloss": 0.7091,
- "market_logloss": 0.5478,
- "clv_avg_pts": 1.78,
- "margin_mae": 10.7,
+ "n": 160,
+ "logloss": 0.7061,
+ "market_logloss": 0.5459,
+ "clv_avg_pts": 1.49,
+ "margin_mae": 10.5,
  "market_margin_mae": null
 }
