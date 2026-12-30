@@ -1,0 +1,374 @@
+{
+ "season": 2026,
+ "week": 17,
+ "games": [
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "gameday": "2026-12-31",
+   "away": "BAL",
+   "home": "CIN",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.3913,
+   "proj_home_margin": 7.6,
+   "qb_assumed": {
+    "away": "Jacoby Brissett",
+    "home": "Joe Burrow"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 398,
+    "ml_home": -523,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_WAS_JAX",
+   "gameday": "2027-01-02",
+   "away": "WAS",
+   "home": "JAX",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.3638,
+   "proj_home_margin": 10.2,
+   "qb_assumed": {
+    "away": "Jayden Daniels",
+    "home": "Trevor Lawrence"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 239,
+    "ml_home": -292,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_KC_LAC",
+   "gameday": "2027-01-02",
+   "away": "KC",
+   "home": "LAC",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.6948,
+   "proj_home_margin": -12.2,
+   "qb_assumed": {
+    "away": "Patrick Mahomes",
+    "home": "Justin Herbert"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -390,
+    "ml_home": 310,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_NO_ATL",
+   "gameday": "2027-01-03",
+   "away": "NO",
+   "home": "ATL",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.5668,
+   "proj_home_margin": -3.4,
+   "qb_assumed": {
+    "away": "Spencer Rattler",
+    "home": "Daniel Jones"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -155,
+    "ml_home": 130,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_SEA_CAR",
+   "gameday": "2027-01-03",
+   "away": "SEA",
+   "home": "CAR",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.581,
+   "proj_home_margin": -3.6,
+   "qb_assumed": {
+    "away": "Sam Darnold",
+    "home": "Bryce Young"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -183,
+    "ml_home": 154,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_IND_CLE",
+   "gameday": "2027-01-03",
+   "away": "IND",
+   "home": "CLE",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.438,
+   "proj_home_margin": 5.3,
+   "qb_assumed": {
+    "away": "Anthony Richardson",
+    "home": "Shedeur Sanders"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 193,
+    "ml_home": -233,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_NYG_DAL",
+   "gameday": "2027-01-03",
+   "away": "NYG",
+   "home": "DAL",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.4862,
+   "proj_home_margin": 1.4,
+   "qb_assumed": {
+    "away": "J.J. McCarthy",
+    "home": "Dak Prescott"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 154,
+    "ml_home": -183,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_BUF_MIA",
+   "gameday": "2027-01-03",
+   "away": "BUF",
+   "home": "MIA",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.747,
+   "proj_home_margin": -15.6,
+   "qb_assumed": {
+    "away": "Josh Allen",
+    "home": "Kyle McCord"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -1440,
+    "ml_home": 850,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_MIN_NYJ",
+   "gameday": "2027-01-03",
+   "away": "MIN",
+   "home": "NYJ",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.5321,
+   "proj_home_margin": -0.8,
+   "qb_assumed": {
+    "away": "Kirk Cousins",
+    "home": "Geno Smith"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -205,
+    "ml_home": 171,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_LA_TB",
+   "gameday": "2027-01-03",
+   "away": "LA",
+   "home": "TB",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.5486,
+   "proj_home_margin": -1.5,
+   "qb_assumed": {
+    "away": "Matthew Stafford",
+    "home": "Baker Mayfield"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -195,
+    "ml_home": 163,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_PIT_TEN",
+   "gameday": "2027-01-03",
+   "away": "PIT",
+   "home": "TEN",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.5775,
+   "proj_home_margin": -4.1,
+   "qb_assumed": {
+    "away": "Will Howard",
+    "home": "Cam Ward"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -136,
+    "ml_home": 115,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_LV_ARI",
+   "gameday": "2027-01-03",
+   "away": "LV",
+   "home": "ARI",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.569,
+   "proj_home_margin": -3.5,
+   "qb_assumed": {
+    "away": "Fernando Mendoza",
+    "home": "Kedon Slovis"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -287,
+    "ml_home": 234,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_DET_CHI",
+   "gameday": "2027-01-03",
+   "away": "DET",
+   "home": "CHI",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.4608,
+   "proj_home_margin": 2.3,
+   "qb_assumed": {
+    "away": "Jared Goff",
+    "home": "Caleb Williams"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 188,
+    "ml_home": -226,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_PHI_SF",
+   "gameday": "2027-01-03",
+   "away": "PHI",
+   "home": "SF",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.3338,
+   "proj_home_margin": 13.0,
+   "qb_assumed": {
+    "away": "Joe Milton III",
+    "home": "Brock Purdy"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 990,
+    "ml_home": -1860,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_DEN_NE",
+   "gameday": "2027-01-03",
+   "away": "DEN",
+   "home": "NE",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.5618,
+   "proj_home_margin": -2.3,
+   "qb_assumed": {
+    "away": "Bo Nix",
+    "home": "Tommy DeVito"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": -146,
+    "ml_home": 124,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  },
+  {
+   "game_id": "2026_17_HOU_GB",
+   "gameday": "2027-01-04",
+   "away": "HOU",
+   "home": "GB",
+   "filed": "2026-12-30T23:08:44Z",
+   "model": "nfl-v1",
+   "p_away": 0.5055,
+   "proj_home_margin": 0.9,
+   "qb_assumed": {
+    "away": "C.J. Stroud",
+    "home": "Jordan Love"
+   },
+   "line_at_file": {
+    "book": "draftkings",
+    "ml_away": 148,
+    "ml_home": -176,
+    "captured": "20261230T014308Z"
+   },
+   "revised": null,
+   "close": null,
+   "result": null
+  }
+ ]
+}
